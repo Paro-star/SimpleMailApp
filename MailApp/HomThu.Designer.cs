@@ -55,6 +55,7 @@
             btn_soanThu.TabIndex = 0;
             btn_soanThu.Text = "Soạn thư";
             btn_soanThu.UseVisualStyleBackColor = true;
+            btn_soanThu.Click += this.btn_soanThu_Click;
             // 
             // btn_lamMoi
             // 

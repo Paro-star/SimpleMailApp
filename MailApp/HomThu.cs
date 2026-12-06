@@ -1,18 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
-using System.Windows.Forms;
-
-namespace MailApp
+﻿namespace MailApp
 {
     public partial class HomThu : Form
     {
-        public HomThu()
+
+        private readonly string _email, _appPassword;
+        public HomThu(string email, string appPassword)
         {
             InitializeComponent();
+            _email = email;
+            _appPassword = appPassword;
+        }
+
+        public void btn_soanThu_Click(object sender, EventArgs e)
+        {
+            SoanThu f = new SoanThu();
+            f.Show();
         }
     }
 }
