@@ -31,8 +31,8 @@
             lb_email = new Label();
             lb_appPsswd = new Label();
             btn_dangNhap = new Button();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
+            txt_email = new TextBox();
+            txt_psswd = new TextBox();
             cb_showPsswd = new CheckBox();
             SuspendLayout();
             // 
@@ -64,32 +64,35 @@
             btn_dangNhap.Name = "btn_dangNhap";
             btn_dangNhap.Size = new Size(97, 27);
             btn_dangNhap.TabIndex = 2;
-            btn_dangNhap.Text = "LOGIN";
+            btn_dangNhap.Text = "Đăng nhập";
             btn_dangNhap.UseVisualStyleBackColor = true;
+            btn_dangNhap.Click += btn_dangNhap_Click;
             // 
-            // textBox1
+            // txt_email
             // 
-            textBox1.Location = new Point(234, 150);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(296, 23);
-            textBox1.TabIndex = 3;
+            txt_email.Location = new Point(234, 150);
+            txt_email.Name = "txt_email";
+            txt_email.Size = new Size(296, 23);
+            txt_email.TabIndex = 3;
             // 
-            // textBox2
+            // txt_psswd
             // 
-            textBox2.Location = new Point(234, 221);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(296, 23);
-            textBox2.TabIndex = 4;
+            txt_psswd.Location = new Point(234, 221);
+            txt_psswd.Name = "txt_psswd";
+            txt_psswd.Size = new Size(296, 23);
+            txt_psswd.TabIndex = 4;
+            txt_psswd.UseSystemPasswordChar = true;
             // 
             // cb_showPsswd
             // 
             cb_showPsswd.AutoSize = true;
             cb_showPsswd.Location = new Point(536, 227);
             cb_showPsswd.Name = "cb_showPsswd";
-            cb_showPsswd.Size = new Size(113, 19);
+            cb_showPsswd.Size = new Size(104, 19);
             cb_showPsswd.TabIndex = 5;
-            cb_showPsswd.Text = "Show Password?";
+            cb_showPsswd.Text = "Hiện mật khẩu";
             cb_showPsswd.UseVisualStyleBackColor = true;
+            cb_showPsswd.CheckedChanged += cb_showPsswd_CheckedChanged;
             // 
             // DangNhap
             // 
@@ -97,8 +100,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(cb_showPsswd);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(txt_psswd);
+            Controls.Add(txt_email);
             Controls.Add(btn_dangNhap);
             Controls.Add(lb_appPsswd);
             Controls.Add(lb_email);
@@ -113,8 +116,8 @@
         private Label lb_email;
         private Label lb_appPsswd;
         private Button btn_dangNhap;
-        private TextBox textBox1;
-        private TextBox textBox2;
+        private TextBox txt_email;
+        private TextBox txt_psswd;
         private CheckBox cb_showPsswd;
     }
 }
