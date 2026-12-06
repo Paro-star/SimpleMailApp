@@ -1,6 +1,6 @@
 ﻿namespace MailApp
 {
-    partial class Mailtem
+    partial class MailItem
     {
         /// <summary> 
         /// Required designer variable.
@@ -28,21 +28,22 @@
         /// </summary>
         private void InitializeComponent()
         {
-            lbl_nguoiGui = new Label();
+            lb_nguoiGui = new Label();
             lb_noiDungTT = new Label();
             lb_thoiGian = new Label();
             SuspendLayout();
             // 
-            // lbl_nguoiGui
+            // lb_nguoiGui
             // 
-            lbl_nguoiGui.Location = new Point(12, 10);
-            lbl_nguoiGui.Name = "lbl_nguoiGui";
-            lbl_nguoiGui.Size = new Size(170, 20);
-            lbl_nguoiGui.TabIndex = 0;
-            lbl_nguoiGui.Text = "label1";
+            lb_nguoiGui.Location = new Point(12, 10);
+            lb_nguoiGui.Name = "lb_nguoiGui";
+            lb_nguoiGui.Size = new Size(170, 20);
+            lb_nguoiGui.TabIndex = 0;
+            lb_nguoiGui.Text = "label1";
             // 
             // lb_noiDungTT
             // 
+            lb_noiDungTT.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             lb_noiDungTT.AutoEllipsis = true;
             lb_noiDungTT.Location = new Point(190, 10);
             lb_noiDungTT.Name = "lb_noiDungTT";
@@ -61,16 +62,16 @@
             lb_thoiGian.Text = "label1";
             lb_thoiGian.TextAlign = ContentAlignment.MiddleRight;
             // 
-            // Mailtem
+            // MailItem
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(lb_thoiGian);
             Controls.Add(lb_noiDungTT);
-            Controls.Add(lbl_nguoiGui);
+            Controls.Add(lb_nguoiGui);
             Cursor = Cursors.Hand;
             Margin = new Padding(0, 0, 0, 1);
-            Name = "Mailtem";
+            Name = "MailItem";
             Size = new Size(750, 40);
             ResumeLayout(false);
             PerformLayout();
@@ -78,7 +79,7 @@
 
         #endregion
 
-        private Label lbl_nguoiGui;
+        private Label lb_nguoiGui;
         private Label lb_noiDungTT;
         private Label lb_thoiGian;
     }

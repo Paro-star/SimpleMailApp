@@ -35,8 +35,8 @@
             // 
             // flpn_frame
             // 
+            flpn_frame.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             flpn_frame.AutoScroll = true;
-            flpn_frame.Dock = DockStyle.Fill;
             flpn_frame.FlowDirection = FlowDirection.TopDown;
             flpn_frame.Location = new Point(0, 0);
             flpn_frame.Name = "flpn_frame";
@@ -55,7 +55,7 @@
             btn_soanThu.TabIndex = 0;
             btn_soanThu.Text = "Soạn thư";
             btn_soanThu.UseVisualStyleBackColor = true;
-            btn_soanThu.Click += this.btn_soanThu_Click;
+            btn_soanThu.Click += btn_soanThu_Click;
             // 
             // btn_lamMoi
             // 
@@ -67,6 +67,7 @@
             btn_lamMoi.TabIndex = 1;
             btn_lamMoi.Text = "Làm mới";
             btn_lamMoi.UseVisualStyleBackColor = true;
+            btn_lamMoi.Click += btn_lamMoi_Click;
             // 
             // HomThu
             // 

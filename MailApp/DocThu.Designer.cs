@@ -32,6 +32,7 @@
             lb_nguoiGui = new Label();
             lb_thoiGian = new Label();
             webView21 = new Microsoft.Web.WebView2.WinForms.WebView2();
+            btn_back = new Button();
             ((System.ComponentModel.ISupportInitialize)webView21).BeginInit();
             SuspendLayout();
             // 
@@ -74,11 +75,22 @@
             webView21.TabIndex = 3;
             webView21.ZoomFactor = 1D;
             // 
+            // btn_back
+            // 
+            btn_back.Location = new Point(634, 32);
+            btn_back.Name = "btn_back";
+            btn_back.Size = new Size(100, 34);
+            btn_back.TabIndex = 4;
+            btn_back.Text = "<----";
+            btn_back.UseVisualStyleBackColor = true;
+            btn_back.Click += btn_back_Click;
+            // 
             // DocThu
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 615);
+            Controls.Add(btn_back);
             Controls.Add(webView21);
             Controls.Add(lb_thoiGian);
             Controls.Add(lb_nguoiGui);
@@ -95,5 +107,6 @@
         private Label lb_nguoiGui;
         private Label lb_thoiGian;
         private Microsoft.Web.WebView2.WinForms.WebView2 webView21;
+        private Button btn_back;
     }
 }

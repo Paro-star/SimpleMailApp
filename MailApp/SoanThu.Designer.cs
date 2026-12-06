@@ -34,6 +34,8 @@
             txt_nguoiNhan = new TextBox();
             txt_tieuDe = new TextBox();
             rtxt_noiDung = new RichTextBox();
+            btn_them = new Button();
+            flpn_dinhKem = new FlowLayoutPanel();
             SuspendLayout();
             // 
             // lb_nguoiNhan
@@ -62,6 +64,7 @@
             btn_gui.TabIndex = 2;
             btn_gui.Text = "GỬI";
             btn_gui.UseVisualStyleBackColor = true;
+            btn_gui.Click += btn_gui_Click;
             // 
             // txt_nguoiNhan
             // 
@@ -85,11 +88,32 @@
             rtxt_noiDung.TabIndex = 5;
             rtxt_noiDung.Text = "";
             // 
+            // btn_them
+            // 
+            btn_them.Location = new Point(28, 351);
+            btn_them.Name = "btn_them";
+            btn_them.Size = new Size(75, 23);
+            btn_them.TabIndex = 6;
+            btn_them.Text = "THÊM FILE";
+            btn_them.UseVisualStyleBackColor = true;
+            btn_them.Click += btn_them_Click;
+            // 
+            // flpn_dinhKem
+            // 
+            flpn_dinhKem.AutoScroll = true;
+            flpn_dinhKem.Location = new Point(118, 414);
+            flpn_dinhKem.Name = "flpn_dinhKem";
+            flpn_dinhKem.Size = new Size(619, 36);
+            flpn_dinhKem.TabIndex = 7;
+            flpn_dinhKem.WrapContents = false;
+            // 
             // SoanThu
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(flpn_dinhKem);
+            Controls.Add(btn_them);
             Controls.Add(rtxt_noiDung);
             Controls.Add(txt_tieuDe);
             Controls.Add(txt_nguoiNhan);
@@ -110,5 +134,7 @@
         private TextBox txt_nguoiNhan;
         private TextBox txt_tieuDe;
         private RichTextBox rtxt_noiDung;
+        private Button btn_them;
+        private FlowLayoutPanel flpn_dinhKem;
     }
 }
